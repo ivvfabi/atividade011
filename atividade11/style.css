@@ -1,0 +1,20 @@
+h1 {
+    background-color: rgb(147, 11, 189);
+    width: 300px;
+}
+h2 {
+    background-color: rgba(163, 36, 175, 0.945);
+    width: 300px;
+}
+h3 {
+background-color: darkorchid;
+width: 300px;
+height: 100px;
+}
+
+span {
+    color: rgb(201, 177, 224);
+}
+body {
+    background-color: oklch(62.7% 0.265 303.9);
+}

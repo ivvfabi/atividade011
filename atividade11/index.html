@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASCATA, ESPECIFICIDADE, COMBINADORES, BOX MODEL E DISPLAY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <a href="#inicio"><span>cascata CSS</span></a> <br>
+   <a href="#Relações entre seletores"> <span>Relações entre seletores</span></a> <br>
+   <a href="#Pseudo-classes mais comuns"><span>Pseudo-classes mais comuns</span></a> <br>
+   <a href="#Display"><span>Display</span></a> <br>
+   <a href="#box Model"><span>box Model</span></a> <br>
+<h1 id="inicio">cascata CSS</h1>
+    <h2>Ordem de prioridade</h2>
+    <ol>
+        <li>Regras com important têm maior força.
+        </li>
+        <li>A especificidade define quem vence:</li>
+    </ol>
+    <p><span>Tag (peso baixo).</span></p>
+    <p><span>
+Classe (peso médio).</span></p>
+    <p><span>ID (peso alto).</span></p>
+    <br>
+        <p>3.Se ainda houver empate, vale a última regra escrita no arquivo. </p>
+        <h2 id="Relações entre seletores">Relações entre seletores</h2>
+        <p><strong>Descendente:</strong> afeta elementos que estão dentro de outro, em qualquer nível.</p>
+        <p><strong>Filho direto: </strong>afeta apenas elementos que são filhos imediatos.</p>
+      <p><strong>Irmão adjacente:</strong> pega o próximo elemento logo após outro.</p>  
+      <P><strong>Irmão geral: </strong> afeta todos os elementos irmãos que vêm depois.</P>
+      <h2 id="Pseudo-classes mais comuns">Pseudo-classes mais comuns</h2>
+      <p><strong>first-child:</strong> seleciona o primeiro filho.</p>
+      <p><strong>last-child:</strong>seleciona o último filho.</p>
+      <p><strong>nth-child(odd):</strong> seleciona elementos ímpares.</p>
+      <p><strong>nth-child(even):</strong> seleciona elementos pares.</p>
+      <p><strong>nth-of-type(n):</strong> seleciona pelo tipo de tag na ordem.</p>
+      <h2 id="Display">Display</h2>
+      <p>Block: ocupa a linha toda, força quebra, aceita largura e altura.</p>
+      <P>Inline: fica na mesma linha, ocupa apenas o tamanho do conteúdo</P>
+      <p><strong>Inline-block:</strong>mistura os dois, fica em linha mas aceita largura e altura.</p>
+      <h3 id="box Model">Box Model</h3>
+      <p><strong>Margin:</strong>espaço externo.</p>
+      <p><strong>Border: </strong> a borda que envolve o elemento.</p>
+      <p><strong>Padding:</strong>espaço interno.</p>
+      <p><strong>Content:</strong>o conteúdo em si.</p>
+      <h2>Shorthand (atalho)</h2>
+      <p>1 valor → todos os lados.<p>
+        <p>2 valores → cima/baixo e esquerda/direita.</p>
+        <p>3 valores → cima, lados e baixo.</p>
+        <p>4 valores → cima, direita, baixo e esquerda.</p>
+        <h2>Box-sizing</h2>
+        <p><strong>Content-box</strong> largura considera apenas o conteúdo</p>
+        <p><strong>Border-box:</strong>largura inclui padding e border, facilitando o controle do layout.</p>
+</body>
+</html>
